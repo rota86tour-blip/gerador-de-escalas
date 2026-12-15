@@ -11,3 +11,10 @@
 .week-start-row td{border-top:3px solid #9bb8a7}
 .weekend-row td:first-child{font-weight:800}
 @media print{.weekend-row td{print-color-adjust:exact;-webkit-print-color-adjust:exact}.week-start-row td{border-top:3px solid #789889}}
+
+/* Calendário alinhado de segunda a domingo */
+.calendar-weekdays{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin:8px 0}.calendar-weekdays div{text-align:center;font-size:10px;font-weight:800;letter-spacing:.7px;color:#60746a;padding:8px 4px;background:#edf3ef;border-radius:7px}.day-empty{background:transparent;border:0;box-shadow:none;min-height:0}.calendar-weekend{background:#f4f7f5;border-color:#dce5df}
+.weekend-row td{background:#f5f7f6}.saturday-row td{background:#f1f5ff}.sunday-row td{background:#fff2e8}.week-start-row td{border-top:2px solid #9ab5a5}
+@media(max-width:850px){.calendar-weekdays{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:600px){.calendar-weekdays{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{.calendar-weekdays{display:grid;grid-template-columns:repeat(7,1fr)}}
