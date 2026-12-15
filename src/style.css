@@ -4,3 +4,10 @@
 .rulebox{border:1px solid #e2ebe5;background:#fbfdfb;border-radius:12px;padding:16px;margin:18px 0}.rulebox h3{font:800 15px Manrope;margin:0 0 8px;color:#234638}.rulebox p{line-height:1.5}.rulebox label{max-width:420px;margin:12px 0 0}.callout.success{background:#edf8f0;border-color:#4b9b67;color:#326b45}.sunday-summary{margin-top:22px}.sunday-summary .tablewrap{margin-top:10px}
 
 .weekday-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0 6px}.weekday-option{display:flex!important;align-items:center;gap:9px;padding:10px 12px;border:1px solid var(--border,#dfe6e2);border-radius:10px;background:#fff;cursor:pointer}.weekday-option input{width:17px;height:17px;margin:0;accent-color:#16734b}.weekday-option span{font-weight:600}.rulebox ul{margin:8px 0 8px 20px}.rulebox li{margin:5px 0}
+/* Destaque visual da lista por fim de semana e separação entre semanas */
+.weekend-row td{background:#f2f5ff}
+.saturday-row td{background:#eef4ff}
+.sunday-row td{background:#fff1e8}
+.week-start-row td{border-top:3px solid #9bb8a7}
+.weekend-row td:first-child{font-weight:800}
+@media print{.weekend-row td{print-color-adjust:exact;-webkit-print-color-adjust:exact}.week-start-row td{border-top:3px solid #789889}}
